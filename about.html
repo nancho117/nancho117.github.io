@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于 · 鸠之巢</title>
+  <meta name="description" content="关于鸠之巢——一座私人档案馆。">
+  <meta name="theme-color" content="#0b131a">
+  <link rel="stylesheet" href="/style.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="鸠之巢 首页">
+      <span class="brand__zh">鸠之巢</span>
+      <span class="brand__en">The nest of Streptopelia</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/" data-nav="home"><i>01</i>首页</a>
+      <a href="/works.html" data-nav="works"><i>02</i>卷宗</a>
+      <a href="/about.html" data-nav="about"><i>03</i>关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="page-head__kicker">ABOUT · 03</p>
+        <h1 class="page-head__title">关于此巢</h1>
+        <p class="page-head__latin">About the Nest</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-body" data-reveal>
+          <p><strong>鸠之巢</strong>，倦鸟的归栖地。这里是一个私人档案馆，用来存放写下的文字、画过的图像，以及那些还没长成完整样子的念头。</p>
+          <p>它不急着被谁看见。夜深的时候，这排抽屉会自己亮一会儿，然后重新合上。你若路过，想读就读；不想读，也尽可从檐下走过去。</p>
+          <p>站点的英文名是 <em>The nest of Streptopelia</em>——Streptopelia 是斑鸠属，也就是“鸠”。</p>
+          <p>文本与图像除特别注明外，均为站长所作。若想取用、转载，或只是想说句话，欢迎来信。</p>
+          <!-- 这里可以换成你的自我介绍、联系方式与署名 -->
+          <p class="reader-note">站长署名与联络方式待补</p>
+        </div>
+
+        <aside class="about-card" data-reveal>
+          <h3>馆务</h3>
+          <dl>
+            <dt>站名</dt><dd>鸠之巢</dd>
+            <dt>副名</dt><dd>倦鸟的归栖地</dd>
+            <dt>英文</dt><dd>The nest of Streptopelia</dd>
+            <dt>域</dt><dd>117557.xyz</dd>
+            <dt>收藏</dt><dd>小说 · 随笔 · 图像</dd>
+            <dt>字体</dt><dd>开源字体，许可在案</dd>
+          </dl>
+          <p style="margin-top:18px;font-size:.8rem;line-height:1.9;color:var(--muted)">
+            站点为纯静态页面，所有卷宗存于代码仓库。字体许可：
+            <a href="/licenses/LXGW-WenKai-OFL.txt">霞鹜文楷</a> ·
+            <a href="/licenses/ZCOOL-XiaoWei-OFL.txt">站酷小薇</a> ·
+            <a href="/licenses/Cormorant-Garamond-OFL.txt">Cormorant</a> ·
+            <a href="/licenses/JetBrains-Mono-OFL.txt">JetBrains Mono</a>
+          </p>
+        </aside>
+      </div>
+
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">馆规</h2>
+          <span class="section-no">HOUSE RULES</span>
+        </div>
+        <div class="about-body">
+          <p>一、慢慢读，不赶路。</p>
+          <p>二、可以带走句子，但请留下来处。</p>
+          <p>三、没写完的东西，也值得占一格。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>鸠之巢 · 倦鸟的归栖地</span>
+    <span>THE NEST OF STREPTOPELIA · © <span data-year>2026</span></span>
+  </footer>
+
+  <div class="gramophone" id="gramophone" hidden>
+    <span>留声机</span>
+    <button type="button" data-bgm-toggle>播放</button>
+    <span data-bgm-state>PAUSED</span>
+  </div>
+
+  <script src="/site.js" defer></script>
+</body>
+</html>

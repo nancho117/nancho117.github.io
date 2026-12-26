@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26",
+  "works": [
+    {
+      "id": "001",
+      "slug": "juan-qi.html",
+      "title": "倦栖",
+      "subtitle": "A Place to Rest",
+      "type": "短篇",
+      "date": "2026-12-26",
+      "tags": ["短篇", "夜"],
+      "summary": "夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。"
+    },
+    {
+      "id": "002",
+      "slug": "jie-yue-zhe.html",
+      "title": "借阅者",
+      "subtitle": "The Borrower",
+      "type": "随笔",
+      "date": "2026-12-26",
+      "tags": ["随笔", "档案"],
+      "summary": "档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。"
+    }
+  ]
+}

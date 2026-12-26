@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>卷宗 · 鸠之巢</title>
+  <meta name="description" content="鸠之巢的卷宗目录：短篇、随笔与图像。">
+  <meta name="theme-color" content="#0b131a">
+  <link rel="stylesheet" href="/style.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="鸠之巢 首页">
+      <span class="brand__zh">鸠之巢</span>
+      <span class="brand__en">The nest of Streptopelia</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/" data-nav="home"><i>01</i>首页</a>
+      <a href="/works.html" data-nav="works"><i>02</i>卷宗</a>
+      <a href="/about.html" data-nav="about"><i>03</i>关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="page-head__kicker">ARCHIVE · 02</p>
+        <h1 class="page-head__title">卷宗目录</h1>
+        <p class="page-head__latin">The Archive</p>
+        <p class="page-head__desc">按编号存放的文字与图像。短篇、随笔、札记，尚未归档的碎片也都先放在这里。</p>
+      </div>
+
+      <div class="chips" id="chips" aria-label="按标签筛选">
+        <button class="chip" type="button" aria-pressed="true">全部</button>
+        <button class="chip" type="button" aria-pressed="false">短篇</button>
+        <button class="chip" type="button" aria-pressed="false">随笔</button>
+      </div>
+
+      <div class="works" id="works">
+        <a class="work" href="/juan-qi.html" data-tags="短篇,夜">
+          <div class="work__top"><span>001 / 2026-12-26</span><span class="work__tag">短篇</span></div>
+          <h2 class="work__title">倦栖</h2>
+          <p class="work__sub">A Place to Rest</p>
+          <p class="work__summary">夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。</p>
+          <span class="work__more">阅读全文 →</span>
+        </a>
+        <a class="work" href="/jie-yue-zhe.html" data-tags="随笔,档案">
+          <div class="work__top"><span>002 / 2026-12-26</span><span class="work__tag">随笔</span></div>
+          <h2 class="work__title">借阅者</h2>
+          <p class="work__sub">The Borrower</p>
+          <p class="work__summary">档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。</p>
+          <span class="work__more">阅读全文 →</span>
+        </a>
+      </div>
+      <noscript>
+        <p class="works-empty">未启用脚本时筛选不可用，但仍可直接点击卷宗阅读。</p>
+      </noscript>
+
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">还在路上</h2>
+          <span class="section-no">COMING · SOON</span>
+        </div>
+        <p class="page-head__desc">新的卷宗会按编号继续添置。图像与更长的篇目，也会在这里慢慢排开。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>鸠之巢 · 倦鸟的归栖地</span>
+    <span>THE NEST OF STREPTOPELIA · © <span data-year>2026</span></span>
+  </footer>
+
+  <div class="gramophone" id="gramophone" hidden>
+    <span>留声机</span>
+    <button type="button" data-bgm-toggle>播放</button>
+    <span data-bgm-state>PAUSED</span>
+  </div>
+
+  <script src="/site.js" defer></script>
+</body>
+</html>

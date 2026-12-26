@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>借阅者 · 鸠之巢</title>
+  <meta name="description" content="借阅者——一篇关于档案馆的随笔。">
+  <meta name="theme-color" content="#0b131a">
+  <link rel="stylesheet" href="/style.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reader-progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="鸠之巢 首页">
+      <span class="brand__zh">鸠之巢</span>
+      <span class="brand__en">The nest of Streptopelia</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/" data-nav="home"><i>01</i>首页</a>
+      <a href="/works.html" data-nav="works"><i>02</i>卷宗</a>
+      <a href="/about.html" data-nav="about"><i>03</i>关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="reader-head">
+        <a class="reader-back" href="/works.html">← 返回卷宗目录</a>
+        <p class="reader-head__no">ARCHIVE / 002</p>
+        <h1 class="reader-title">借阅者</h1>
+        <p class="reader-sub">The Borrower</p>
+        <div class="reader-meta">
+          <span>随笔</span>
+          <span>2026-12-26</span>
+          <span>档案 · 借夜</span>
+        </div>
+        <span class="reader-note">示例文本 · 可替换</span>
+      </header>
+
+      <div class="reader-tools" role="group" aria-label="阅读设置">
+        <span class="tool-label">READING</span>
+        <button class="tool" type="button" data-fs-dec aria-label="减小字号">A−</button>
+        <button class="tool" type="button" data-fs-inc aria-label="增大字号">A+</button>
+        <button class="tool" type="button" data-lh>行距 松</button>
+      </div>
+
+      <article class="prose">
+        <p>档案馆不借书。它借夜。</p>
+        <p>每晚，守夜人会把白天的名字一一收进抽屉，再给它们换上的新的封皮。这样，第二天来找它们的人，就要多走一段路，多问一句话，多记得一点什么。</p>
+        <p>有一晚来了个年轻人，借一份一九三七年留下的雨。守夜人说，雨早就还了，只剩下一页潮湿的味道。</p>
+        <p>年轻人问：能闻吗？</p>
+        <p>守夜人把灯往前推了推。</p>
+        <p>年轻人低下头，闻了很久。他说，像小时候教室的走廊。</p>
+        <p>守夜人点点头，在登记簿上写下：一次借阅，期限一夜。</p>
+        <p>第二天早上，那一页纸干了。年轻人来过的那行字，墨水却还是湿的。</p>
+        <p class="end-mark">※</p>
+      </article>
+
+      <nav class="reader-foot" aria-label="卷宗前后">
+        <a href="/juan-qi.html">← 上一篇：倦栖</a>
+        <a href="/works.html">目录 →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>鸠之巢 · 倦鸟的归栖地</span>
+    <span>THE NEST OF STREPTOPELIA · © <span data-year>2026</span></span>
+  </footer>
+
+  <div class="gramophone" id="gramophone" hidden>
+    <span>留声机</span>
+    <button type="button" data-bgm-toggle>播放</button>
+    <span data-bgm-state>PAUSED</span>
+  </div>
+
+  <script src="/site.js" defer></script>
+</body>
+</html>

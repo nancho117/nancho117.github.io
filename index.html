@@ -2,11 +2,133 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>我的主页</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鸠之巢 — 倦鸟的归栖地</title>
+  <meta name="description" content="鸠之巢，倦鸟的归栖地。一座收存未竟故事与旧日文字的私人档案馆。">
+  <meta name="theme-color" content="#0b131a">
+  <meta property="og:title" content="鸠之巢 — 倦鸟的归栖地">
+  <meta property="og:description" content="一座收存未竟故事与旧日文字的私人档案馆。">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="/lxgw-wenkai.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/zcool-xiaowei.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script>document.documentElement.className += " js";</script>
 </head>
 <body>
-  <h1>你好，这是我的主页</h1>
-  <p>正在搭建中</p>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="开屏">
+    <div class="gate__inner">
+      <p class="gate__eyebrow">VOL. 01 · PRIVATE ARCHIVE</p>
+      <div class="cover" role="img" aria-label="鸠之巢——倦鸟的归栖地">
+        <div class="cover__top"><span>NO. 001</span><span>EST. 2026</span></div>
+        <div class="cover__text">
+          <div class="cover__title">鸠之巢</div>
+          <p class="cover__sub">倦鸟的归栖地</p>
+          <div class="cover__rule" aria-hidden="true"></div>
+          <p class="cover__latin">The nest of Streptopelia</p>
+        </div>
+        <div class="cover__bottom"><span>私人档案馆</span><span>PRIVATE ARCHIVE</span></div>
+      </div>
+      <button class="btn" type="button" data-enter>推门进入 <span class="btn__en">Enter</span></button>
+      <p class="gate__hint">轻触进入 · 按 Enter</p>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="鸠之巢 首页">
+      <span class="brand__zh">鸠之巢</span>
+      <span class="brand__en">The nest of Streptopelia</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/" data-nav="home"><i>01</i>首页</a>
+      <a href="/works.html" data-nav="works"><i>02</i>卷宗</a>
+      <a href="/about.html" data-nav="about"><i>03</i>关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <span class="corner corner--tl" aria-hidden="true"></span>
+      <span class="corner corner--tr" aria-hidden="true"></span>
+      <div class="hero__inner">
+        <p class="hero__kicker">VOL. 01 · PRIVATE ARCHIVE · EST. 2026</p>
+        <h1 class="hero__title">鸠之巢</h1>
+        <p class="hero__latin">The nest of Streptopelia</p>
+        <p class="hero__desc">倦鸟的归栖地。收存未竟的故事、旧日的文字，与尚未归位的片刻。</p>
+        <div class="hero__meta">
+          <span>ARCHIVE <b>002</b> 篇</span>
+          <span>STATUS <b>持续收录</b></span>
+          <span>PLACE <b>夜之檐下</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">卷宗精选</h2>
+          <span class="section-no">SELECTED · 01</span>
+        </div>
+        <div class="works">
+          <a class="work" href="/juan-qi.html" data-tags="短篇,夜" data-reveal>
+            <div class="work__top"><span>001 / 2026-12-26</span><span class="work__tag">短篇</span></div>
+            <h2 class="work__title">倦栖</h2>
+            <p class="work__sub">A Place to Rest</p>
+            <p class="work__summary">夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。</p>
+            <span class="work__more">阅读全文 →</span>
+          </a>
+          <a class="work" href="/jie-yue-zhe.html" data-tags="随笔,档案" data-reveal>
+            <div class="work__top"><span>002 / 2026-12-26</span><span class="work__tag">随笔</span></div>
+            <h2 class="work__title">借阅者</h2>
+            <p class="work__sub">The Borrower</p>
+            <p class="work__summary">档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。</p>
+            <span class="work__more">阅读全文 →</span>
+          </a>
+        </div>
+        <p style="margin-top:26px" data-reveal>
+          <a class="btn" href="/works.html">查看全部卷宗 <span class="btn__en">All works</span></a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title">关于此巢</h2>
+          <span class="section-no">ABOUT · 02</span>
+        </div>
+        <div class="about-grid">
+          <div class="about-body" data-reveal>
+            <p>这里不是简历，也不是作品集。它更像档案馆靠里的那一排抽屉：不开灯的时候，名字都不响。</p>
+            <p>收进来的东西未必完成，也未必值得被谁读到。它们只是曾经来过，被放在这里，等下一次有人从窗前经过。</p>
+            <p><a class="reader-back" href="/about.html">关于此巢与站长 →</a></p>
+          </div>
+          <aside class="about-card" data-reveal>
+            <h3>巢志</h3>
+            <dl>
+              <dt>名称</dt><dd>鸠之巢</dd>
+              <dt>英文</dt><dd>The nest of Streptopelia</dd>
+              <dt>建立</dt><dd>2026</dd>
+              <dt>收录</dt><dd>小说 · 随笔 · 图像</dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <span>鸠之巢 · 倦鸟的归栖地</span>
+    <span>THE NEST OF STREPTOPELIA · © <span data-year>2026</span></span>
+  </footer>
+
+  <div class="gramophone" id="gramophone" hidden>
+    <span>留声机</span>
+    <button type="button" data-bgm-toggle>播放</button>
+    <span data-bgm-state>PAUSED</span>
+  </div>
+
+  <script src="/site.js" defer></script>
 </body>
 </html>
