@@ -6,6 +6,7 @@ on:
       - "content/**"
       - "templates/**"
       - "build.py"
+      - "subset_fonts.py"
       - ".github/workflows/build.yml"
   workflow_dispatch:
 
@@ -22,6 +23,10 @@ jobs:
           python-version: "3.x"
       - name: 生成站点
         run: python3 build.py
+      - name: 收窄中文字体
+        run: |
+          pip install --quiet fonttools brotli
+          python3 subset_fonts.py
       - name: 提交生成结果
         run: |
           git config user.name "github-actions[bot]"

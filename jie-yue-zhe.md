@@ -7,7 +7,6 @@ tags: [随笔, 档案]
 meta: 档案 · 借夜
 summary: 档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。
 featured: true
-note: 示例文本 · 可替换
 order: 2
 ---
 

@@ -17,6 +17,12 @@
     }
   };
 
+  function escapeHtml(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
   /* ---------- 年份 ---------- */
   doc.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
@@ -136,12 +142,13 @@
     function card(work) {
       var a = doc.createElement("a");
       a.className = "work";
-      a.href = "/" + work.slug;
+      a.href = "/" + work.slug + ".html";
       a.setAttribute("data-tags", (work.tags || []).join(","));
       a.innerHTML =
         '<div class="work__top"><span>' + (work.id || "") + ' / ' + (work.date || "") + '</span>' +
         '<span class="work__tag">' + (work.type || "文本") + '</span></div>' +
         '<h2 class="work__title">' + work.title + '</h2>' +
+        (work.author ? '<p class="work__author">作者 · ' + escapeHtml(work.author) + '</p>' : "") +
         (work.subtitle ? '<p class="work__sub">' + work.subtitle + '</p>' : "") +
         '<p class="work__summary">' + (work.summary || "") + '</p>' +
         '<span class="work__more">阅读全文 →</span>';

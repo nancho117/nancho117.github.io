@@ -7,7 +7,6 @@ tags: [短篇, 夜]
 meta: 夜 · 归巢
 summary: 夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。
 featured: true
-note: 示例文本 · 可替换
 order: 1
 ---
 

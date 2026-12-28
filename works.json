@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "works": [
     {
+      "id": "卷首",
+      "slug": "gui-qi",
+      "title": "归栖",
+      "subtitle": "",
+      "author": "",
+      "type": "卷首",
+      "date": "2026-12-29",
+      "tags": [
+        "卷首"
+      ],
+      "summary": "拍打起灰蓝的翅膀 衔过来干枯的枝条 交织拼凑起挡不住风的巢 我可以飞得很远 但不能离得太远 鸟儿需要一个真正的家 屋里的",
+      "featured": false,
+      "frontispiece": true
+    },
+    {
       "id": "001",
-      "slug": "juan-qi.html",
+      "slug": "juan-qi",
       "title": "倦栖",
       "subtitle": "A Place to Rest",
+      "author": "",
       "type": "短篇",
       "date": "2026-12-26",
       "tags": [
@@ -13,13 +29,15 @@
         "夜"
       ],
       "summary": "夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。",
-      "featured": true
+      "featured": true,
+      "frontispiece": false
     },
     {
       "id": "002",
-      "slug": "jie-yue-zhe.html",
+      "slug": "jie-yue-zhe",
       "title": "借阅者",
       "subtitle": "The Borrower",
+      "author": "",
       "type": "随笔",
       "date": "2026-12-26",
       "tags": [
@@ -27,7 +45,8 @@
         "档案"
       ],
       "summary": "档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。",
-      "featured": true
+      "featured": true,
+      "frontispiece": false
     }
   ]
 }

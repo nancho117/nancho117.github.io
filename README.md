@@ -1,46 +1,74 @@
 # 鸠之巢 · The nest of Streptopelia
 
-倦鸟的归栖地 —— 纯文字、纯静态的个人档案馆（扁平结构，方便网页一次上传）。
+倦鸟的归栖地 —— 纯文字、纯静态的个人档案馆。
 
-## 文件
+**内容只维护 `content/*.md`，其余都会自动生成。**
 
-- `index.html` 首页（文字开屏 + 首屏）
-- `works.html` 卷宗目录（由 `build.py` 生成卡片与筛选标签）
-- `juan-qi.html` / `jie-yue-zhe.html` 两篇示例卷宗
-- `about.html` 关于；`404.html` 找不到页面
-- `style.css` 全部样式（含字体声明）
-- `site.js` 开屏 / 筛选 / 阅读工具 / 留声机
-- `works.json` 卷宗清单（**唯一需要维护的数据**）
-- `build.py` 内容生成器
-- `lxgw-wenkai.woff2` `zcool-xiaowei.woff2` `cormorant-*.woff2` `jetbrains-mono-*.woff2` 自托管开源字体
-- `FONT-LICENSES.txt` 字体许可
+## 发布一篇新作品
 
-## 添加一篇新卷宗
+1. 打开 GitHub 仓库，点 **Add file → Create new file**
+2. 文件名填 `content/你的文件名.md`（如 `content/xin-pian.md`）
+3. 写下 front matter 与正文（见下）
+4. 点 **Commit changes**
 
-1. 复制 `juan-qi.html`，改名为新文件名（如 `xin-pian.html`）
-2. 改标题、日期、标签、正文
-3. 在 `works.json` 的 `works` 数组里加一条，`slug` 写文件名；想上首页精选就写 `"featured": true`
-4. 运行：
+提交后 GitHub Actions 会自动运行 `build.py`，生成正文页、更新目录/首页/前后篇链接，
+再由 GitHub Pages 发布。通常两三分钟后线上可见。
 
-```bash
-python3 build.py
+## 文件写法
+
+```markdown
+---
+title: 新篇名
+subtitle: English subtitle（可省）
+author: 作者署名（可省；不写就不显示）
+date: 2026-12-30
+type: 短篇
+tags: [短篇, 夜]
+summary: 列表里显示的一句话简介
+featured: true        # 可选：是否上首页精选
+note: 备注（可省，显示在标题下）
+order: 1              # 可选：同日期时的排序，小的在前
+frontispiece: true    # 可选：卷首作品，置顶并显示「卷首」编号
+---
+正文用 Markdown 写。
+
+段落之间空一行。
+
+## 小标题
+
+> 引用
+
+**粗体**、*斜体*、`代码`、[链接](https://example.com)
 ```
 
-脚本会自动更新卷宗目录卡片、筛选标签、首页精选和篇数、以及每篇前后的「上一篇/下一篇」
+支持：段落、`#`/`##`/`###` 标题、`>` 引用、`-` / `1.` 列表、`---` 分隔线、粗体、斜体、行内代码、链接。暂不支持图片语法，需要时用 `<img src="/xxx.jpg" alt="">`。
 
-HTML 里 `<!-- XXX:START -->` 与 `<!-- XXX:END -->` 之间的内容都是生成的，不用手改
+## 目录
 
-## 添加图片（以后）
+```
+content/                 内容源（只改这里）
+templates/reader.html    正文页模板
+build.py                 生成器（纯 Python 标准库）
+.github/workflows/       自动构建
+works.json               生成物
+works.html / index.html  含生成区域
+<slug>.html              由 content 生成的正文页
+```
 
-图片放根目录，正文里写 `<img src="/xxx.jpg" alt="说明">`。目前站点按纯文字版运行，未放图片。
-
-## 添加背景音乐
-
-音频命名为 `bgm.mp3` 放根目录，刷新后右下角自动出现留声机；没有文件时整条隐藏。
+`works.json`、`works.html`、`index.html` 的生成区域、正文页，都不用手改。
 
 ## 本地预览
 
 ```bash
+python3 build.py
 python3 -m http.server 8000
 ```
-访问 `http://127.0.0.1:8000/`。
+
+访问 `http://127.0.0.1:8000/`。也可以 `git commit` 后让 Actions 重复生成。
+
+## 其它
+
+- 背景音乐：把 `bgm.mp3` 放根目录即可
+- 字体：霞鹜文楷、站酷小薇、Cormorant Garamond、JetBrains Mono，均为 OFL
+- 中文字体使用按当前站点用字生成的子集；新增作品后可运行 `python3 subset_fonts.py` 重新裁剪（GitHub Actions 会自动执行），需要 `fonttools` 与 `brotli`
+- 许可：见 `FONT-LICENSES.txt`

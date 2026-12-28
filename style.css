@@ -356,14 +356,6 @@ img { max-width: 100%; display: block; }
   font-size: clamp(1rem, 2.6vw, 1.22rem);
   color: var(--blue);
 }
-.gate__hint {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 0.9rem;
-  color: var(--muted);
-  letter-spacing: 0.1em;
-}
-
 @keyframes gateIn {
   from { opacity: 0; transform: translateY(18px); }
   to { opacity: 1; transform: none; }
@@ -492,6 +484,53 @@ img { max-width: 100%; display: block; }
 .corner--tl { left: var(--pad); top: 96px; border-width: 1px 0 0 1px; }
 .corner--tr { right: var(--pad); top: 96px; border-width: 1px 1px 0 0; }
 
+/* ---------- 卷首 ---------- */
+
+.frontispiece {
+  padding: clamp(52px, 8vw, 96px) 0;
+  border-bottom: 1px solid var(--line-soft);
+  background:
+    radial-gradient(75% 80% at 50% 0%, rgba(80, 112, 127, 0.14), transparent 65%);
+}
+.frontispiece__inner {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+}
+.frontispiece__kicker {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.32em;
+  color: var(--blue);
+}
+.frontispiece__text {
+  margin: clamp(22px, 3.6vw, 34px) 0 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.02rem, 2vw, 1.24rem);
+  line-height: 2.2;
+  letter-spacing: 0.08em;
+  color: var(--paper);
+}
+.frontispiece__text p { margin: 0 0 1.5em; }
+.frontispiece__text p:last-child { margin-bottom: 0; }
+.frontispiece__source {
+  margin: clamp(20px, 3vw, 30px) 0 0;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+.frontispiece__source a {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease);
+}
+.frontispiece__source a:hover { border-color: var(--blue); }
+
 /* ---------- 作品卡 ---------- */
 
 .works {
@@ -559,6 +598,13 @@ img { max-width: 100%; display: block; }
   font-style: italic;
   font-size: 0.98rem;
   color: var(--blue);
+}
+.work__author {
+  margin: 2px 0 0;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: var(--warm);
 }
 .work__summary {
   margin: 6px 0 0;
@@ -691,6 +737,13 @@ img { max-width: 100%; display: block; }
   font-style: italic;
   font-size: 1.1rem;
   color: var(--blue);
+}
+.reader-author {
+  margin: 6px 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--warm);
 }
 .reader-meta {
   display: flex;
@@ -1000,3 +1053,41 @@ img { max-width: 100%; display: block; }
   .nav { gap: 10px; }
   .nav a { font-size: 0.62rem; }
 }
+
+/* 正文内嵌排版：标题、引用、列表、分隔线 */
+.prose h2,
+.prose h3,
+.prose h4 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--paper);
+  margin: 2.2em 0 0.8em;
+  text-indent: 0;
+  line-height: 1.4;
+}
+.prose h2 { font-size: 1.5em; }
+.prose h3 { font-size: 1.28em; }
+.prose h4 { font-size: 1.1em; color: var(--blue-pale); }
+.prose blockquote {
+  margin: 1.8em 0;
+  padding-left: 1.2em;
+  border-left: 1px solid var(--blue-deep);
+  color: var(--paper-dim);
+  font-style: italic;
+}
+.prose blockquote p { text-indent: 0; margin: 0; }
+.prose ul,
+.prose ol { margin: 0 0 1.35em; padding-left: 1.6em; }
+.prose li { margin: 0.35em 0; }
+.prose hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2.4em 0;
+}
+.prose code {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  color: var(--blue-pale);
+}
+.prose a { color: var(--blue); }
