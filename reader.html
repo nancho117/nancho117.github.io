@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · 鸠之巢</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0b131a">
+  <link rel="stylesheet" href="/style.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reader-progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="鸠之巢 首页">
+      <span class="brand__zh">鸠之巢</span>
+      <span class="brand__en">The nest of Streptopelia</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/" data-nav="home"><i>01</i>首页</a>
+      <a href="/works.html" data-nav="works"><i>02</i>卷宗</a>
+      <a href="/about.html" data-nav="about"><i>03</i>关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="reader-head">
+        <a class="reader-back" href="/works.html">← 返回卷宗目录</a>
+        <p class="reader-head__no">ARCHIVE / {{id}}</p>
+        <h1 class="reader-title">{{title}}</h1>
+{{subtitle}}
+        <div class="reader-meta">
+          <span>{{type}}</span>
+          <span>{{date}}</span>
+{{meta}}
+        </div>
+{{note}}
+      </header>
+
+      <div class="reader-tools" role="group" aria-label="阅读设置">
+        <span class="tool-label">READING</span>
+        <button class="tool" type="button" data-fs-dec aria-label="减小字号">A−</button>
+        <button class="tool" type="button" data-fs-inc aria-label="增大字号">A+</button>
+        <button class="tool" type="button" data-lh>行距 松</button>
+      </div>
+
+      <article class="prose">
+{{content}}
+        <p class="end-mark">※</p>
+      </article>
+
+      <nav class="reader-foot" aria-label="卷宗前后">
+        <!-- PREVNEXT:START -->
+        <!-- PREVNEXT:END -->
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>鸠之巢 · 倦鸟的归栖地</span>
+    <span>THE NEST OF STREPTOPELIA · © <span data-year>2026</span></span>
+  </footer>
+
+  <div class="gramophone" id="gramophone" hidden>
+    <span>留声机</span>
+    <button type="button" data-bgm-toggle>播放</button>
+    <span data-bgm-state>PAUSED</span>
+  </div>
+
+  <script src="/site.js" defer></script>
+</body>
+</html>
