@@ -6,7 +6,7 @@
       "slug": "gui-qi",
       "title": "归栖",
       "subtitle": "",
-      "author": "",
+      "author": "MapleBleak",
       "type": "卷首",
       "date": "2026-12-29",
       "tags": [
@@ -14,14 +14,15 @@
       ],
       "summary": "拍打起灰蓝的翅膀 衔过来干枯的枝条 交织拼凑起挡不住风的巢 我可以飞得很远 但不能离得太远 鸟儿需要一个真正的家 屋里的",
       "featured": false,
-      "frontispiece": true
+      "frontispiece": true,
+      "poem": true
     },
     {
       "id": "001",
       "slug": "juan-qi",
       "title": "倦栖",
       "subtitle": "A Place to Rest",
-      "author": "",
+      "author": "南朝启华",
       "type": "短篇",
       "date": "2026-12-26",
       "tags": [
@@ -30,14 +31,15 @@
       ],
       "summary": "夜里十一点，城里的灯一盏盏往回收。图书馆背后的旧楼有一扇窗，关得很早，开得很轻。",
       "featured": true,
-      "frontispiece": false
+      "frontispiece": false,
+      "poem": false
     },
     {
       "id": "002",
       "slug": "jie-yue-zhe",
       "title": "借阅者",
       "subtitle": "The Borrower",
-      "author": "",
+      "author": "南朝启华",
       "type": "随笔",
       "date": "2026-12-26",
       "tags": [
@@ -46,7 +48,8 @@
       ],
       "summary": "档案馆不借书，它借夜。每晚，守夜人把白天的名字收进抽屉，再为它们换上新的封皮。",
       "featured": true,
-      "frontispiece": false
+      "frontispiece": false,
+      "poem": false
     }
   ]
 }

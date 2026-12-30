@@ -20,7 +20,7 @@
 ---
 title: 新篇名
 subtitle: English subtitle（可省）
-author: 作者署名（可省；不写就不显示）
+author: 作者署名（可省；不写默认南朝启华）
 date: 2026-12-30
 type: 短篇
 tags: [短篇, 夜]
@@ -29,6 +29,7 @@ featured: true        # 可选：是否上首页精选
 note: 备注（可省，显示在标题下）
 order: 1              # 可选：同日期时的排序，小的在前
 frontispiece: true    # 可选：卷首作品，置顶并显示「卷首」编号
+poem: true            # 可选：诗歌类正文，居中排列且取消首行缩进
 ---
 正文用 Markdown 写。
 

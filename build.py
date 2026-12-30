@@ -30,6 +30,7 @@ WORKS_PAGE = ROOT / "works" / "index.html" if NESTED else ROOT / "works.html"
 INDEX_PAGE = ROOT / "index.html"
 BASE = "/works/" if NESTED else "/"
 INDEX_URL = "/works/" if NESTED else "/works.html"
+DEFAULT_AUTHOR = "南朝启华"
 
 
 def esc(s):
@@ -124,7 +125,7 @@ def load_works():
             "slug": slug,
             "title": str(meta.get("title", slug)),
             "subtitle": str(meta.get("subtitle", "")),
-            "author": str(meta.get("author", "")),
+            "author": str(meta.get("author", "") or DEFAULT_AUTHOR),
             "date": str(meta.get("date", "")),
             "type": str(meta.get("type", "")),
             "tags": meta.get("tags", []) if isinstance(meta.get("tags"), list) else [],
@@ -132,6 +133,7 @@ def load_works():
             "summary": summary,
             "featured": bool(meta.get("featured", False)),
             "frontispiece": bool(meta.get("frontispiece", False)),
+            "poem": bool(meta.get("poem", False)),
             "note": str(meta.get("note", "")),
             "order": int(meta.get("order", 0) or 0),
             "_body": body,
@@ -161,11 +163,13 @@ def render_reader(tpl, w, content_html):
     meta_txt = w["meta"] or " · ".join(w["tags"])
     meta = f'          <span>{esc(meta_txt)}</span>' if meta_txt else ""
     note = f'        <span class="reader-note">{esc(w["note"])}</span>' if w["note"] else ""
+    prose_class = " prose--poem" if w.get("poem") else ""
     indent = "\n".join("        " + line for line in content_html.splitlines())
     out = out.replace("{{subtitle}}", sub)
     out = out.replace("{{author}}", author)
     out = out.replace("{{meta}}", meta)
     out = out.replace("{{note}}", note)
+    out = out.replace("{{prose_class}}", prose_class)
     out = out.replace("{{content}}", indent)
     return out
 
@@ -236,7 +240,7 @@ def main():
     # works.json
     data = {
         "updated": max((w["date"] for w in works), default=""),
-        "works": [{k: w[k] for k in ("id", "slug", "title", "subtitle", "author", "type", "date", "tags", "summary", "featured", "frontispiece")} for w in works],
+        "works": [{k: w[k] for k in ("id", "slug", "title", "subtitle", "author", "type", "date", "tags", "summary", "featured", "frontispiece", "poem")} for w in works],
     }
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
